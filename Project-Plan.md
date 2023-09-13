@@ -1,6 +1,6 @@
 # Project Plan
 
-## Team Members and Skillsets
+## Team Members
 Sourish Wawdhane
 ssw969
 
