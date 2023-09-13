@@ -18,6 +18,7 @@ sga653
 
 ## Sprint Velocity
 
+
 ## Collaboration Tools Used
 
 ## Implementation Methodology
