@@ -47,4 +47,4 @@ sga653
 * WhatsApp
 
 ## Implementation Methodology
-* 
+* Agile
